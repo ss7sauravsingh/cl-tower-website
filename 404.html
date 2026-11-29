@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page Not Found | CL Tower</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { display: grid; place-items: center; margin: 0; min-height: 100vh; padding: 1.5rem; color: #f5f3ef; background: #0b0b0b; text-align: center; font: 1rem/1.6 system-ui,sans-serif; }
+    main { max-width: 38rem; }
+    p { margin: 0 0 1rem; }
+    .brand { color: #e2c691; text-transform: uppercase; letter-spacing: .18em; }
+    h1 { margin: 0 0 1rem; font: 400 clamp(3rem,9vw,6rem)/.99 Georgia,serif; }
+    a { display: inline-block; padding: .75rem 1.25rem; border: 1px solid #e2c691; color: #e2c691; text-underline-offset: .25em; }
+    a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="brand">CL Tower</p>
+    <h1>Page not found.</h1>
+    <p>Return to the CL Tower homepage to find your way.</p>
+    <a href="/" id="home-link">Back to home</a>
+  </main>
+  <script>
+    if (location.hostname.endsWith(".github.io") && location.pathname.startsWith("/cl-tower-website/")) {
+      document.querySelector("#home-link").href = "/cl-tower-website/";
+    }
+  </script>
+</body>
+</html>

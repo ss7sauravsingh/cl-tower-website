@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.env.*
+node_modules/
+.venv/
+__pycache__/
+/assets/js/preview-reviews.js
+/assets/images/reviews/preview-portrait-*.webp

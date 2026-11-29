@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 520">
+  <rect width="840" height="520" fill="#181715"/>
+  <defs>
+    <path id="contour" d="M-40 410C140 354 60 278 184 225c85-36 63-117 168-149 108-33 176 46 207 6 57-73 176-106 278-41M-70 476c148-9 203-92 223-136 40-86 146-75 172-150 33-97 208-105 256-52 60 65 142-22 230-19 61 2 99 25 155 39"/>
+    <radialGradient id="fade"><stop offset="0" stop-color="#181715"/><stop offset=".32" stop-color="#181715" stop-opacity=".96"/><stop offset="1" stop-color="#181715" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g fill="none" stroke="#c9a66b" stroke-width="1.2" opacity=".30">
+    <use href="#contour" transform="translate(-65 -135)"/><use href="#contour" transform="translate(-55 -105)"/><use href="#contour" transform="translate(-40 -75)"/><use href="#contour" transform="translate(-25 -40)"/><use href="#contour"/>
+    <use href="#contour" transform="translate(18 37)"/><use href="#contour" transform="translate(37 73)"/><use href="#contour" transform="translate(56 111)"/><use href="#contour" transform="translate(75 151)"/><use href="#contour" transform="translate(96 194)"/><use href="#contour" transform="translate(117 240)"/><use href="#contour" transform="translate(140 289)"/><use href="#contour" transform="translate(163 338)"/>
+  </g>
+  <rect width="840" height="520" fill="url(#fade)"/>
+</svg>

@@ -1,0 +1,52 @@
+.travel-map {
+  isolation: isolate;
+  height: clamp(22rem, 43vw, 32rem);
+  margin-bottom: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--line);
+  background: var(--surface-raised);
+}
+
+.travel-map .leaflet-tile-pane { filter: saturate(.75); }
+
+.travel-map-pin,
+.travel-stop-number {
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid var(--gold-light);
+  border-radius: 50%;
+  background: var(--black);
+  color: var(--gold-light);
+  font: 700 .875rem/1 var(--body);
+}
+
+.travel-map-pin { box-shadow: 0 1px 5px #0008; }
+.travel-map-pin--hotel { background: var(--gold-light); color: var(--black); }
+
+.travel-map .leaflet-popup-content-wrapper,
+.travel-map .leaflet-popup-tip {
+  background: var(--surface);
+  color: var(--white);
+}
+
+.travel-map .leaflet-popup-content-wrapper { border-radius: 4px; }
+.travel-map .leaflet-popup-content { font: .9375rem/1.4 var(--body); }
+.travel-map .leaflet-popup-content p { margin: .3rem 0; }
+.travel-map .leaflet-popup-content a { display: inline-block; margin-top: .35rem; color: var(--gold-light); }
+.travel-map .leaflet-popup-close-button { color: var(--gold-light); }
+
+.travel-stop-button {
+  display: flex;
+  align-items: baseline;
+  gap: .6rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.travel-stop-button:hover { color: var(--gold-light); }
+.travel-stop-number { flex: 0 0 1.55rem; width: 1.55rem; height: 1.55rem; align-self: start; margin-top: .17em; }
