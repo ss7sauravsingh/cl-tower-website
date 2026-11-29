@@ -40,6 +40,8 @@
   .room-showcase figure:first-child .photo-link { height: auto; aspect-ratio: 1.42; }
   .room-showcase .photo-link { height: auto; aspect-ratio: 1.02; }
   .destination-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #destination:has(+ #guest-reviews[hidden]) { padding-block-end: 1.5rem; }
+  #guest-reviews[hidden] + #our-location { padding-block-start: 1.75rem; }
   .location-grid { gap: 1.8rem; }
   .footer-main { grid-template-columns: minmax(0,.65fr) minmax(0,1.35fr); }
   .footer-main > :first-child { grid-column: 1 / -1; }
