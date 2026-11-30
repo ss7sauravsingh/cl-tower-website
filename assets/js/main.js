@@ -177,7 +177,7 @@
   function roomFigure(room, gallery) {
     const figure = element("figure");
     const anchor = element("a", "photo-link");
-    anchor.href = gallery ? room.fullSrc || room.src : "rooms.html";
+    anchor.href = gallery ? room.fullSrc || room.src : "rooms/";
     anchor.append(imageElement(room));
     if (gallery) {
       anchor.dataset.galleryImage = "";
