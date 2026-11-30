@@ -3,6 +3,13 @@
   .footer-main:has(.footer-connect:not([hidden])) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
+@media (width < 64rem) {
+  /* Preserve the amenities row height after removing the laundry subtitle. */
+  .amenity-item:has(> .icon use[href$="#laundry"]):not(:has(> p)) {
+    padding-bottom: calc(1.65rem + 1lh);
+  }
+}
+
 @media (max-width: 48rem) {
   :root { --header-height: 4.55rem; }
   .header-inner { grid-template-columns: 1fr auto; }
