@@ -3,100 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0b0b">
-  <title>Contact &amp; Directions | CL Tower, McLeod Ganj</title>
-  <meta name="description" content="Find CL Tower near KCC Bank in Meethanala, McLeod Ganj, Dharamshala. View the hotel address, directions and direct enquiry options.">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="CL Tower">
-  <meta property="og:title" content="Contact &amp; Directions | CL Tower">
-  <meta property="og:description" content="Find CL Tower in McLeod Ganj, Dharamshala, Himachal Pradesh.">
-  <meta property="og:image" content="assets/images/placeholders/himalayan-evening.webp">
-  <meta property="og:image:alt" content="Illustrative Himalayan mountain landscape at dusk">
-  <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/responsive.css">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
-  <link rel="stylesheet" href="assets/css/travel-map.css">
-  <link rel="stylesheet" href="assets/css/desktop.css?v=wide-layout" media="(min-width: 64rem)">
-  <script src="assets/js/config.js?v=amenities" defer></script>
-  <script src="assets/js/main.js" defer></script>
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
-  <script src="assets/js/travel-map.js" defer></script>
+  <title>Contact Us | CL Tower</title>
+  <link rel="canonical" href="https://cltowergroup.com/contact/">
+  <script>location.replace("contact/" + location.search + location.hash);</script>
+  <meta http-equiv="refresh" content="0; url=contact/">
 </head>
-<body data-page="contact">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="./" aria-label="CL Tower home"><img src="assets/logo/logo.svg" width="167" height="49" alt="CL Tower McLeod Ganj"></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation" hidden><span></span><span></span></button>
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="./">Home</a><a href="rooms.html">Rooms</a><a href="contact.html" aria-current="page">Contact Us</a>
-        <a class="button button-outline mobile-enquiry" href="#hotel-details" data-enquiry="Hotel details" data-whatsapp-label="Stay enquiries">Hotel details</a>
-      </nav>
-      <a class="button button-outline header-enquiry" href="#hotel-details" data-enquiry="Hotel details" data-whatsapp-label="Stay enquiries">Hotel details</a>
-    </div>
-  </header>
-  <main id="main">
-    <section class="hero hero-sub hero-contact" aria-labelledby="hero-heading">
-      <img class="hero-image" data-hotel-image="contact" src="assets/images/placeholders/himalayan-evening.webp" srcset="assets/images/placeholders/himalayan-evening-small.webp 800w, assets/images/placeholders/himalayan-evening.webp 1536w" sizes="100vw" width="1536" height="1024" fetchpriority="high" alt="">
-      <div class="hero-content wrap">
-        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a><span aria-hidden="true">/</span><span aria-current="page">Contact Us</span></nav>
-        <h1 id="hero-heading">We look forward to<br> <em>welcoming you.</em></h1>
-      </div>
-    </section>
-
-    <section class="section location-section contact-section" id="hotel-details" aria-labelledby="contact-heading">
-      <div class="wrap location-grid">
-        <div class="location-copy" data-reveal>
-          <p class="eyebrow">Get in touch</p><h2 id="contact-heading">Find <em>CL Tower.</em></h2>
-          <div class="contact-list">
-            <div><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#pin"/></svg><div><h3>Hotel address</h3><address data-address>CL Tower, near KCC Bank, Meethanala, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India</address></div></div>
-            <div data-contact-row hidden><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#phone"/></svg><div><h3>Call Rajat</h3><a data-contact-link="phone" data-contact-value hidden></a></div></div>
-            <div data-contact-row hidden><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#whatsapp"/></svg><div><h3>WhatsApp</h3><a data-contact-link="whatsapp" data-contact-value hidden></a></div></div>
-            <div data-contact-row hidden><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#mail"/></svg><div><h3>Email</h3><a data-contact-link="email" data-contact-value hidden></a></div></div>
-            <div data-reception-row hidden><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#clock"/></svg><div><h3>Reception hours</h3><p data-reception-hours></p></div></div>
-          </div>
-          <a class="button button-dark" data-directions href="https://www.google.com/maps/dir/?api=1&amp;destination=CL%20Tower%2C%20near%20KCC%20Bank%2C%20Meethanala%2C%20McLeod%20Ganj%2C%20Dharamshala%2C%20Himachal%20Pradesh%20176215%2C%20India" target="_blank" rel="noopener noreferrer">Get directions</a>
-        </div>
-        <div class="map-panel" data-map-panel>
-          <div class="map-fallback" data-map-fallback><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#pin"/></svg><strong>McLeod Ganj</strong><span>Dharamshala, Himachal Pradesh</span></div>
-        </div>
-      </div>
-    </section>
-    <section class="section section-dark travel-section" id="getting-here" aria-labelledby="travel-heading">
-      <div class="wrap">
-        <div class="section-heading section-heading-split" data-reveal>
-          <div><p class="eyebrow">Air and rail</p><h2 id="travel-heading">Getting <em>here.</em></h2></div>
-          <p>Approximate distances from CL Tower. Your route may vary.</p>
-        </div>
-        <div class="travel-map" id="arrival-map" role="region" aria-label="Map of CL Tower and nearby airport and railway stations" hidden></div>
-        <ul class="distance-list">
-          <li class="distance-row" data-travel-point="32.165278,76.261944" data-travel-origin="Kangra Airport, Gaggal, Himachal Pradesh">
-            <div class="landmark-title"><h3>Gaggal Airport</h3><span class="distance-value">17.5 km</span></div>
-            <p class="distance-detail">Kangra Airport</p>
-          </li>
-          <li class="distance-row" data-travel-point="32.1085062,76.3887448">
-            <div class="landmark-title"><h3>Nagrota Bagwan Railway Station</h3><span class="distance-value">26.2 km</span></div>
-          </li>
-          <li class="distance-row" data-travel-point="32.0851478,76.2626658">
-            <div class="landmark-title"><h3>Kangra Railway Station</h3><span class="distance-value">27.3 km</span></div>
-          </li>
-          <li class="distance-row" data-travel-point="32.1104878,76.4206682">
-            <div class="landmark-title"><h3>Chamunda Marg Railway Station</h3><span class="distance-value">29.4 km</span></div>
-          </li>
-        </ul>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer">
-    <div class="wrap footer-main">
-      <div><a class="brand" href="./" aria-label="CL Tower home"><img src="assets/logo/logo.svg" width="167" height="49" alt="CL Tower McLeod Ganj"></a><p class="footer-tagline" data-tagline>Elevated Comfort. Timeless Hospitality.</p></div>
-      <nav aria-label="Footer navigation"><p class="eyebrow">Explore</p><a href="./">Home</a><a href="rooms.html">Rooms</a><a href="contact.html">Contact Us</a></nav>
-      <div><p class="eyebrow">Find us</p><address data-address>CL Tower, near KCC Bank, Meethanala, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India</address><a class="text-link" data-directions href="https://www.google.com/maps/dir/?api=1&amp;destination=CL%20Tower%2C%20near%20KCC%20Bank%2C%20Meethanala%2C%20McLeod%20Ganj%2C%20Dharamshala%2C%20Himachal%20Pradesh%20176215%2C%20India" target="_blank" rel="noopener noreferrer">Get directions</a></div>
-      <div class="footer-connect" data-footer-connect hidden><p class="eyebrow">Get in touch</p><a data-contact-link="phone" data-contact-value hidden></a><a data-contact-link="whatsapp" hidden>WhatsApp</a><a data-contact-link="email" data-contact-value hidden></a><div data-socials></div></div>
-    </div>
-    <div class="wrap footer-bottom"><p>© <span data-year>2026</span> CL Tower. All Rights Reserved.</p><a href="#">Back to top <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#up"/></svg></a></div>
-  </footer>
-  <a class="floating-chat" data-contact-link="whatsapp" data-tooltip="Chat with us" aria-label="Chat with CL Tower on WhatsApp" hidden><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#whatsapp"/></svg></a>
+<body>
+  <a href="contact/">Continue to Contact Us</a>
 </body>
 </html>

@@ -16,7 +16,8 @@ Python is only for local preview. Hosting requires a static file server. The thr
 
 ```text
 CL Tower Website/
-├── index.html, rooms.html, contact.html
+├── index.html, rooms/index.html, contact/index.html
+├── rooms.html, contact.html (redirects for old links)
 ├── 404.html, robots.txt, .nojekyll
 ├── README.md, .gitignore
 └── assets/
@@ -59,7 +60,7 @@ Put approved property photos in `assets/images/hotel/` and room photos in `asset
 }
 ```
 
-For the room gallery, add one such object per photo to `roomImages`. The first three appear on Home, while Rooms displays the entire list. You can supply `fullSrc` for a larger lightbox version, `srcset` and `sizes` for responsive images, and `caption` for the lightbox. To group photographs, add `{ id, name }` entries to `roomCategories` and set each photograph’s `category` to the relevant ID. Update the static images in `index.html` and `rooms.html` too so visitors with JavaScript disabled see the same photos. Set `showPreviewImages` to `false` before launch if you want to hide any remaining fallback imagery.
+For the room gallery, add one such object per photo to `roomImages`. The first three appear on Home, while Rooms displays the entire list. You can supply `fullSrc` for a larger lightbox version, `srcset` and `sizes` for responsive images, and `caption` for the lightbox. To group photographs, add `{ id, name }` entries to `roomCategories` and set each photograph’s `category` to the relevant ID. Update the static images in `index.html` and `rooms/index.html` too so visitors with JavaScript disabled see the same photos. Set `showPreviewImages` to `false` before launch if you want to hide any remaining fallback imagery.
 
 ### Image credits and preview assets
 
@@ -90,7 +91,7 @@ The existing local checkout uses `origin` for the public [cl-tower-website repos
 
 ```sh
 git status
-git add .gitignore .nojekyll index.html rooms.html contact.html 404.html robots.txt assets README.md
+git add .gitignore .nojekyll index.html rooms.html contact.html rooms contact 404.html robots.txt assets README.md
 git commit -m "Build CL Tower static website"
 git push -u origin main
 ```
@@ -110,7 +111,7 @@ If the intended use is eligible, push the files to `main`. In **Settings → Pag
 
 ### Use a commercial static host
 
-Choose a host that permits the intended hotel use. Upload the root HTML files, `robots.txt` and `assets/` together, or connect the repository and set its publish directory to the root with the build command empty. Configure the host’s custom 404 if necessary. Add DNS records supplied by the host, enable HTTPS, and repeat the page and link checks. The site has no server-side routing and uses relative URLs for the public pages and assets.
+Choose a host that permits the intended hotel use. Upload the root HTML files, `robots.txt`, `rooms/`, `contact/` and `assets/` together, or connect the repository and set its publish directory to the root with the build command empty. Configure the host’s custom 404 if necessary. Add DNS records supplied by the host, enable HTTPS, and repeat the page and link checks. The site has no server-side routing and uses relative URLs for the public pages and assets.
 
 ## Before production
 
