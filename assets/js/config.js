@@ -98,7 +98,7 @@ window.CL_TOWER = {
     { title: "24-hour Room Service", icon: "bell", verified: true },
     { title: "Free Wi-Fi", description: "Suitable for work", icon: "wifi", verified: true },
     { title: "Newspaper", description: "English-language", icon: "newspaper", verified: true },
-    { title: "Laundry Service", description: "Complimentary", icon: "laundry", verified: true },
+    { title: "Laundry Service", icon: "laundry", verified: true },
     { title: "TV", icon: "tv", verified: true },
     { title: "Security Guard", icon: "shield", verified: true },
     { title: "First-aid Services", icon: "first-aid", verified: true },
