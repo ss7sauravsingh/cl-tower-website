@@ -75,7 +75,7 @@
 
 .hero-media {
   position: relative;
-  min-height: clamp(13rem, 53vw, 20rem);
+  min-height: clamp(15.75rem, 65vw, 24rem);
   overflow: hidden;
   border: 1px solid var(--glass-edge);
   border-radius: var(--glass-radius);
@@ -117,6 +117,40 @@
 }
 
 .hero h1 br { display: none; }
+
+.hero-sub {
+  align-content: center;
+  min-height: clamp(20rem, 31vw, 27rem);
+  padding: clamp(1.3rem, 3.6vw, 3.25rem);
+  overflow: hidden;
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--glass-radius);
+  background: var(--surface);
+}
+
+.hero-sub .hero-media {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  min-height: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.hero-sub::after {
+  display: block;
+  background: linear-gradient(90deg, #0b0b0bf5, #0b0b0bc2 33%, #0b0b0b38 68%, #0b0b0b0d);
+}
+
+.hero-sub .hero-content {
+  width: min(100%, 38rem);
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
 .hero-sub .breadcrumbs { margin-bottom: .6rem; }
 .hero-sub .hero-description { text-wrap: balance; }
 .hero-jump { margin-top: 1.15rem; }
@@ -232,6 +266,10 @@ main > .section { padding-block: var(--section-rhythm); }
   .js .site-nav .mobile-enquiry { align-self: stretch; }
 
   .hero h1 { font-size: clamp(2.55rem, 10.3vw, 3.45rem); }
+  .hero-sub { align-content: end; }
+  .hero-sub::after {
+    background: linear-gradient(0deg, #0b0b0bf5, #0b0b0bd9 48%, #0b0b0b1f 92%);
+  }
 }
 
 [data-page="home"] .site-header { margin-bottom: 0; }
@@ -257,10 +295,13 @@ main > .section { padding-block: var(--section-rhythm); }
 }
 
 @media (min-width: 56rem) {
-  .hero { grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); }
-  .hero .hero-content { grid-area: 1 / 1; }
-  .hero-media { grid-area: 1 / 2; min-height: clamp(21rem, 32vw, 27rem); }
-  .hero-home .hero-media { min-height: clamp(25rem, 51svh, 34rem); }
+  .hero-home { grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); }
+  .hero-home .hero-content { grid-area: 1 / 1; }
+  .hero-home .hero-media {
+    grid-area: 1 / 2;
+    min-height: clamp(27rem, 59vh, 37rem);
+    min-height: clamp(27rem, 59svh, 37rem);
+  }
 }
 
 @media (min-width: 64rem) {
