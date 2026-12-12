@@ -27,7 +27,7 @@ window.CL_TOWER = {
     home: {
       src: "assets/images/hotel/cl-tower-exterior-night.webp",
       srcset: "assets/images/hotel/cl-tower-exterior-night-640.webp 640w, assets/images/hotel/cl-tower-exterior-night-1080.webp 1080w, assets/images/hotel/cl-tower-exterior-night.webp 1792w",
-      sizes: "(max-width: 48rem) 100vw, 62vw",
+      sizes: "(max-width: 56rem) 100vw, 62vw",
       width: 1792,
       height: 2400,
       alt: "Illustration of the CL Tower exterior at night with its name lit in gold"
