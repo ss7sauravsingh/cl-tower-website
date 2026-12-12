@@ -83,9 +83,11 @@
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape" && header.classList.contains("menu-open")) setOpen(false, true);
     });
-    document.addEventListener("click", (event) => {
+    const closeOutside = (event) => {
       if (header.classList.contains("menu-open") && !header.contains(event.target)) setOpen(false);
-    });
+    };
+    document.addEventListener("click", closeOutside);
+    document.addEventListener("focusin", closeOutside);
     if (page === "home") {
       const updateHeader = () => header.classList.toggle("is-scrolled", window.scrollY > 24);
       window.addEventListener("scroll", updateHeader, { passive: true });

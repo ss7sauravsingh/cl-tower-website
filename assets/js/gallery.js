@@ -8,7 +8,6 @@
   const images = [...gallery.querySelectorAll("[data-gallery-image]")];
   const photo = viewer.querySelector("[data-gallery-photo]");
   const caption = viewer.querySelector("[data-gallery-caption]");
-  const counter = viewer.querySelector("[data-gallery-counter]");
   const close = viewer.querySelector("[data-gallery-close]");
   const prev = viewer.querySelector("[data-gallery-prev]");
   const next = viewer.querySelector("[data-gallery-next]");
@@ -26,8 +25,6 @@
     photo.alt = description;
     photo.src = anchor.href;
     caption.textContent = (anchor.dataset.galleryCaption || description) + " · " + count;
-    counter.textContent = count;
-    counter.setAttribute("aria-hidden", "true");
   }
 
   for (const [index, anchor] of images.entries()) {
