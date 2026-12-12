@@ -192,6 +192,10 @@ main > .section { padding-block: var(--section-rhythm); }
   background: var(--gold-light);
 }
 
+@media (width < 68rem) {
+  .room-gallery .photo-expand { inset-inline: .8rem auto; }
+}
+
 .amenities-section,
 .enquiry-section {
   background:
@@ -429,6 +433,11 @@ main > .section { padding-block: var(--section-rhythm); }
     min-height: clamp(27rem, 59vh, 37rem);
     min-height: clamp(27rem, 59svh, 37rem);
   }
+}
+
+@media (48rem < width < 64rem) {
+  .hero-sub .hero-description { max-width: 32ch; }
+  .location-grid { align-items: stretch; gap: clamp(1rem, 3vw, 1.65rem); }
 }
 
 @media (min-width: 64rem) {
