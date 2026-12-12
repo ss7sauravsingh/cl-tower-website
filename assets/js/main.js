@@ -163,6 +163,33 @@
     }
   }
 
+  function keepHomeEnquiryClear() {
+    const enquiry = document.querySelector(".hero-home [data-enquiry]");
+    const chat = document.querySelector(".floating-chat:not([hidden])");
+    if (!enquiry || !chat) return;
+
+    const mobile = window.matchMedia("(max-width: 48rem)");
+    const update = () => {
+      if (!mobile.matches) {
+        chat.classList.remove("is-over-enquiry");
+        return;
+      }
+      const button = enquiry.getBoundingClientRect();
+      const widget = chat.getBoundingClientRect();
+      const overlaps = button.left < widget.right && button.right > widget.left &&
+        button.top < widget.bottom && button.bottom > widget.top;
+      chat.classList.toggle("is-over-enquiry", overlaps);
+    };
+
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    if ("ResizeObserver" in window) {
+      const observer = new ResizeObserver(update);
+      observer.observe(enquiry.closest(".hero-home"));
+    }
+    update();
+  }
+
   function imageElement(data, lazy = true) {
     const img = element("img");
     img.alt = data.alt || "";
@@ -420,6 +447,7 @@
   for (const year of queryAll("[data-year]")) year.textContent = String(new Date().getFullYear());
   if (config) {
     setupContact();
+    keepHomeEnquiryClear();
     setupLocation();
     setupPhotos();
     setupAmenities();
