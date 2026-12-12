@@ -285,7 +285,7 @@ main:has(> .enquiry-section:last-child) + .site-footer { border-top: 0; }
 body:has(.floating-chat:not([hidden])) .site-footer { padding-bottom: 4rem; }
 
 .lightbox { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: clamp(.75rem, 3vw, 2.5rem); border: 0; color: var(--white); background: #0b0b0bf7; }
-.lightbox[open] { display: grid; grid-template-rows: auto minmax(0,1fr) auto; gap: .7rem; animation: lightbox-in var(--ease) both; }
+.lightbox[open] { display: grid; grid-template-rows: auto minmax(0,1fr); gap: .7rem; animation: lightbox-in var(--ease) both; }
 .lightbox::backdrop { background: #0b0b0b; }
 .lightbox-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .lightbox-top h2 { font-size: clamp(1.65rem, 3vw, 2.75rem); letter-spacing: -.03em; }
@@ -294,7 +294,6 @@ body:has(.floating-chat:not([hidden])) .site-footer { padding-bottom: 4rem; }
 .lightbox-stage figure { width: 100%; height: 100%; min-height: 0; display: grid; grid-template-rows: minmax(0,1fr) auto; justify-items: center; gap: .5rem; }
 .lightbox-stage img { width: 100%; height: 100%; object-fit: contain; background: var(--surface); }
 .lightbox-stage figcaption { text-align: center; font-size: .875rem; }
-.lightbox-count { text-align: center; font-size: .875rem; color: var(--gold-light); }
 .lightbox-stage .photo-changing { animation: lightbox-in var(--ease) both; }
 @keyframes lightbox-in { from { opacity: .3; } to { opacity: 1; } }
 @keyframes reveal-y { from { opacity: .55; transform: translateY(.6rem); } to { opacity: 1; transform: translateY(0); } }
