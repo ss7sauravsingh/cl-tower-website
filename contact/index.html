@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
   <link rel="stylesheet" href="assets/css/travel-map.css">
   <link rel="stylesheet" href="assets/css/desktop.css?v=wide-layout" media="(min-width: 64rem)">
-  <link rel="stylesheet" href="assets/css/liquid-glass.css">
+  <link rel="stylesheet" href="assets/css/liquid-glass.css?v=section-spacing">
   <script src="assets/js/config.js?v=amenities" defer></script>
   <script src="assets/js/main.js?v=glass" defer></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
@@ -41,10 +41,13 @@
   </header>
   <main id="main">
     <section class="hero hero-sub hero-contact" aria-labelledby="hero-heading">
-      <img class="hero-image" data-hotel-image="contact" src="assets/images/placeholders/himalayan-evening.webp" srcset="assets/images/placeholders/himalayan-evening-small.webp 800w, assets/images/placeholders/himalayan-evening.webp 1536w" sizes="100vw" width="1536" height="1024" fetchpriority="high" alt="">
+      <div class="hero-media">
+        <img class="hero-image" data-hotel-image="contact" src="assets/images/placeholders/himalayan-evening.webp" srcset="assets/images/placeholders/himalayan-evening-small.webp 800w, assets/images/placeholders/himalayan-evening.webp 1536w" sizes="100vw" width="1536" height="1024" fetchpriority="high" alt="">
+      </div>
       <div class="hero-content wrap">
         <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a><span aria-hidden="true">/</span><span aria-current="page">Contact Us</span></nav>
         <h1 id="hero-heading">We look forward to<br> <em>welcoming you.</em></h1>
+        <a class="button button-gold hero-jump" href="contact/#hotel-details">Hotel details</a>
       </div>
     </section>
 
