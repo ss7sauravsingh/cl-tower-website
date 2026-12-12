@@ -18,7 +18,7 @@
   <link rel="stylesheet" href="assets/css/style.css?v=glass">
   <link rel="stylesheet" href="assets/css/responsive.css">
   <link rel="stylesheet" href="assets/css/desktop.css?v=wide-layout" media="(min-width: 64rem)">
-  <link rel="stylesheet" href="assets/css/liquid-glass.css">
+  <link rel="stylesheet" href="assets/css/liquid-glass.css?v=section-spacing">
   <script src="assets/js/config.js?v=amenities" defer></script>
   <script src="assets/js/main.js?v=glass" defer></script>
   <script src="assets/js/gallery.js?v=glass" defer></script>
@@ -38,15 +38,18 @@
   </header>
   <main id="main">
     <section class="hero hero-sub hero-rooms" aria-labelledby="hero-heading">
-      <img class="hero-image" data-hotel-image="rooms" src="assets/images/rooms/night/balcony-guest-room.webp" srcset="assets/images/rooms/night/balcony-guest-room-640.webp 640w, assets/images/rooms/night/balcony-guest-room.webp 1086w" sizes="100vw" width="1086" height="1448" fetchpriority="high" alt="Guest room with a teal headboard and glass doors opening onto a balcony">
+      <div class="hero-media">
+        <img class="hero-image" data-hotel-image="rooms" src="assets/images/rooms/night/balcony-guest-room.webp" srcset="assets/images/rooms/night/balcony-guest-room-640.webp 640w, assets/images/rooms/night/balcony-guest-room.webp 1086w" sizes="100vw" width="1086" height="1448" fetchpriority="high" alt="Guest room with a teal headboard and glass doors opening onto a balcony">
+      </div>
       <div class="hero-content wrap">
         <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a><span aria-hidden="true">/</span><span aria-current="page">Rooms</span></nav>
         <h1 id="hero-heading">Your private <em>retreat.</em></h1>
         <p class="hero-description">A quiet pause between days spent exploring McLeod Ganj.</p>
+        <a class="button button-gold hero-jump" href="rooms/#room-photos">View room photos</a>
       </div>
     </section>
 
-    <section class="section gallery-section" aria-labelledby="gallery-heading">
+    <section class="section gallery-section" id="room-photos" aria-labelledby="gallery-heading">
       <div class="wrap">
         <div class="section-heading" data-reveal>
           <p class="eyebrow">Photo gallery</p>
