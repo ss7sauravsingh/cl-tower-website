@@ -142,8 +142,10 @@
 
 .hero-sub::after {
   display: block;
-  background: linear-gradient(90deg, #0b0b0bf5, #0b0b0bc2 33%, #0b0b0b38 68%, #0b0b0b0d);
+  background: linear-gradient(90deg, #0b0b0bf5, #0b0b0bcc 35%, #0b0b0b26 72%, #0b0b0b0d);
 }
+
+.hero-contact .hero-image { object-position: center 22%; }
 
 .hero-sub .hero-content {
   width: min(100%, 38rem);
@@ -153,6 +155,7 @@
   box-shadow: none;
 }
 
+.hero-sub h1 { line-height: 1.02; }
 .hero-sub .breadcrumbs { margin-bottom: .6rem; }
 .hero-sub .hero-description { text-wrap: balance; }
 .hero-jump { margin-top: 1.15rem; }
@@ -268,10 +271,34 @@ main > .section { padding-block: var(--section-rhythm); }
   .js .site-nav .mobile-enquiry { align-self: stretch; }
 
   .hero h1 { font-size: clamp(2.55rem, 10.3vw, 3.45rem); }
-  .hero-sub { align-content: end; }
-  .hero-sub::after {
-    background: linear-gradient(0deg, #0b0b0bf5, #0b0b0bd9 48%, #0b0b0b1f 92%);
+  .hero-sub {
+    place-items: end center;
+    width: 100%;
+    min-height: 0;
+    margin: 0;
+    padding: clamp(10rem, 41vw, 14.75rem) var(--gutter) 1.7rem;
+    border: 0;
+    border-radius: 0;
+    background: var(--black);
+    text-align: center;
   }
+
+  .hero-sub .hero-media {
+    bottom: auto;
+    height: clamp(19rem, 82vw, 25rem);
+    -webkit-mask-image: linear-gradient(#000 78%, transparent);
+    mask-image: linear-gradient(#000 78%, transparent);
+  }
+
+  .hero-rooms .hero-image { object-position: 55% bottom; }
+  .hero-contact .hero-image { object-position: 42% center; }
+  .hero-sub::after {
+    background: linear-gradient(0deg, var(--black) 19%, #0b0b0bed 31%, #0b0b0b9c 57%, #0b0b0b24 83%, transparent);
+  }
+
+  .hero-sub .breadcrumbs { justify-content: center; margin-bottom: .35rem; }
+  .hero-sub h1,
+  .hero-sub .hero-description { margin-inline: auto; }
 
   .hero-home {
     place-items: end center;
