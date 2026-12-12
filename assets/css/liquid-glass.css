@@ -270,11 +270,76 @@ main > .section { padding-block: var(--section-rhythm); }
   .hero-sub::after {
     background: linear-gradient(0deg, #0b0b0bf5, #0b0b0bd9 48%, #0b0b0b1f 92%);
   }
+
+  .hero-home {
+    place-items: end center;
+    width: 100%;
+    min-height: max(41rem, 86vh);
+    min-height: max(41rem, 86svh);
+    margin: 0;
+    padding: calc(var(--header-height) + 14rem) var(--gutter) 2.1rem;
+  }
+
+  .hero-home .hero-media {
+    position: absolute;
+    z-index: -2;
+    inset: 0 0 auto;
+    height: 82%;
+    min-height: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .hero-home .hero-image { object-position: 57% 14%; }
+  .hero-home::after {
+    display: block;
+    background:
+      linear-gradient(0deg, var(--black) 20%, #0b0b0be8 37%, #0b0b0b66 57%, transparent 75%),
+      linear-gradient(180deg, #0b0b0b80, transparent 24%);
+  }
+
+  .hero-home .hero-content {
+    width: min(100%, 38rem);
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+  }
+
+  .hero-home h1 { font-size: clamp(3.15rem, 11.5vw, 4.8rem); }
+  .stay-section { margin-top: 0; }
+
+  [data-page="home"] .footer-main,
+  [data-page="home"] .footer-main:has(.footer-connect:not([hidden])) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.15rem;
+    padding-bottom: 1.25rem;
+  }
+
+  [data-page="home"] :is(.footer-main nav, .footer-connect) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1rem;
+  }
+
+  [data-page="home"] :is(.footer-main nav, .footer-connect) .eyebrow { flex-basis: 100%; }
+  [data-page="home"] :is(.footer-main nav, .footer-connect) a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    margin-top: 0;
+  }
+
+  [data-page="home"] .footer-bottom { flex-wrap: wrap; gap: 0 .75rem; }
+  [data-page="home"]:has(.floating-chat:not([hidden])) .site-footer {
+    padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
+  }
 }
 
-[data-page="home"] .site-header { margin-bottom: 0; }
-
 @media (width > 48rem) {
+  [data-page="home"] .site-header { margin-bottom: 0; }
+
   .site-header {
     top: .7rem;
     width: min(100% - var(--gutter) * 2, 77rem);
